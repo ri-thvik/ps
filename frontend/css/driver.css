@@ -1,0 +1,744 @@
+/* Import Rider CSS as base */
+@import url('rider.css');
+
+/* ==================== DRIVER SPECIFIC OVERRIDES ==================== */
+:root {
+    --driver-primary: #00C853;
+    --driver-secondary: #00A843;
+}
+
+.splash-logo {
+    background: var(--driver-primary);
+}
+
+.auth-logo {
+    background: var(--driver-primary);
+}
+
+.auth-logo i {
+    color: white;
+}
+
+.auth-footer a {
+    color: var(--driver-primary);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* ==================== DRIVER STATUS ==================== */
+.driver-status {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.status-indicator {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    background: var(--bg-secondary);
+    border-radius: 20px;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    animation: blink 1.5s ease-in-out infinite;
+}
+
+.status-dot.offline {
+    background: var(--text-light);
+    animation: none;
+}
+
+.status-dot.online {
+    background: var(--driver-primary);
+}
+
+.status-dot.active {
+    background: var(--warning-color);
+}
+
+#status-text {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.driver-rating-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 12px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    margin-top: 8px;
+}
+
+.driver-rating-badge i {
+    color: var(--warning-color);
+    font-size: 12px;
+}
+
+/* ==================== OFFLINE SHEET ==================== */
+.offline-content {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.offline-icon {
+    width: 80px;
+    height: 80px;
+    background: var(--bg-secondary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 24px;
+}
+
+.offline-icon i {
+    font-size: 36px;
+    color: var(--text-light);
+}
+
+.offline-content h2 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.offline-content p {
+    color: var(--text-secondary);
+    margin-bottom: 32px;
+}
+
+.btn-go-online {
+    width: 100%;
+    padding: 18px 24px;
+    background: var(--driver-primary);
+    color: white;
+    border: none;
+    border-radius: var(--radius-md);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    transition: all 0.3s ease;
+    margin-bottom: 32px;
+}
+
+.btn-go-online:hover {
+    background: var(--driver-secondary);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+/* ==================== SUMMARY CARD ==================== */
+.summary-card {
+    background: var(--bg-secondary);
+    border-radius: var(--radius-lg);
+    padding: 20px;
+}
+
+.summary-card h3 {
+    font-size: 16px;
+    margin-bottom: 16px;
+    color: var(--text-secondary);
+}
+
+.summary-stats {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.stat-item {
+    text-align: center;
+}
+
+.stat-value {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 4px;
+}
+
+.stat-label {
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+.stat-divider {
+    width: 1px;
+    height: 40px;
+    background: var(--border-color);
+}
+
+/* ==================== ONLINE SHEET ==================== */
+.online-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.online-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    color: var(--driver-primary);
+}
+
+.pulse-dot {
+    width: 10px;
+    height: 10px;
+    background: var(--driver-primary);
+    border-radius: 50%;
+    animation: pulse 2s ease-out infinite;
+}
+
+.btn-go-offline {
+    padding: 8px 16px;
+    background: var(--bg-secondary);
+    border: 2px solid var(--border-color);
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-go-offline:hover {
+    background: var(--border-color);
+}
+
+/* ==================== EARNINGS CARD ==================== */
+.earnings-card {
+    background: linear-gradient(135deg, var(--driver-primary) 0%, var(--driver-secondary) 100%);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.earnings-today {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+}
+
+.earnings-label {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.earnings-amount {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.earnings-progress {
+    margin-top: 12px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 6px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 3px;
+    overflow: hidden;
+    margin-bottom: 8px;
+}
+
+.progress-fill {
+    height: 100%;
+    background: white;
+    border-radius: 3px;
+    transition: width 0.5s ease;
+}
+
+.progress-text {
+    font-size: 13px;
+    opacity: 0.9;
+}
+
+/* ==================== QUICK STATS ==================== */
+.quick-stats {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.quick-stat {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    background: var(--bg-secondary);
+    border-radius: var(--radius-md);
+}
+
+.quick-stat i {
+    font-size: 24px;
+    color: var(--driver-primary);
+}
+
+.quick-stat-value {
+    display: block;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.quick-stat-label {
+    display: block;
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+/* ==================== WAITING MESSAGE ==================== */
+.waiting-message {
+    text-align: center;
+    padding: 32px 0;
+    color: var(--text-secondary);
+}
+
+.waiting-message i {
+    font-size: 32px;
+    margin-bottom: 12px;
+    opacity: 0.5;
+    animation: spin 2s linear infinite;
+}
+
+/* ==================== RIDE REQUEST SHEET ==================== */
+.request-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.request-header h3 {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.request-timer {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 16px;
+    background: var(--warning-color);
+    color: white;
+    border-radius: 20px;
+    font-weight: 700;
+}
+
+.request-details {
+    margin-bottom: 24px;
+}
+
+.request-fare {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    background: linear-gradient(135deg, var(--driver-primary) 0%, var(--driver-secondary) 100%);
+    border-radius: var(--radius-md);
+    color: white;
+    margin-bottom: 20px;
+}
+
+.fare-label {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.fare-amount {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.request-locations {
+    background: var(--bg-secondary);
+    border-radius: var(--radius-md);
+    padding: 16px;
+    margin-bottom: 20px;
+}
+
+.location-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.location-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.location-icon.pickup {
+    background: rgba(0, 200, 83, 0.1);
+    color: var(--driver-primary);
+}
+
+.location-icon.drop {
+    background: rgba(255, 59, 48, 0.1);
+    color: var(--danger-color);
+}
+
+.location-info {
+    flex: 1;
+}
+
+.location-label {
+    display: block;
+    font-size: 12px;
+    color: var(--text-light);
+    margin-bottom: 4px;
+}
+
+.location-address {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.location-distance {
+    font-size: 13px;
+    color: var(--text-secondary);
+    font-weight: 600;
+}
+
+.rider-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    background: var(--bg-secondary);
+    border-radius: var(--radius-md);
+}
+
+.rider-avatar {
+    width: 48px;
+    height: 48px;
+    background: var(--bg-primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: var(--text-secondary);
+}
+
+.rider-details {
+    flex: 1;
+}
+
+.rider-name {
+    display: block;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.rider-rating {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: var(--warning-color);
+    font-size: 13px;
+}
+
+/* ==================== REQUEST ACTIONS ==================== */
+.request-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.btn-reject,
+.btn-accept {
+    flex: 1;
+    padding: 16px 24px;
+    border: none;
+    border-radius: var(--radius-md);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn-reject {
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    border: 2px solid var(--border-color);
+}
+
+.btn-reject:hover {
+    background: var(--border-color);
+}
+
+.btn-accept {
+    background: var(--driver-primary);
+    color: white;
+}
+
+.btn-accept:hover {
+    background: var(--driver-secondary);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+/* ==================== ACTIVE TRIP SHEET ==================== */
+.trip-status-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px;
+    background: var(--bg-secondary);
+    border-radius: var(--radius-md);
+    margin-bottom: 20px;
+}
+
+.trip-status-indicator {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.trip-eta {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.trip-rider-card {
+    margin-bottom: 20px;
+}
+
+.rider-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.rider-avatar-large {
+    width: 56px;
+    height: 56px;
+    background: var(--bg-secondary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    color: var(--text-secondary);
+}
+
+.rider-info-main {
+    flex: 1;
+}
+
+.rider-info-main h3 {
+    font-size: 18px;
+    margin-bottom: 4px;
+}
+
+.rider-rating-main {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: var(--warning-color);
+}
+
+.trip-otp-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 20px;
+    background: linear-gradient(135deg, var(--driver-primary) 0%, var(--driver-secondary) 100%);
+    border-radius: var(--radius-md);
+    color: white;
+    margin-bottom: 20px;
+}
+
+.otp-label {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.otp-value {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.trip-route-info {
+    background: var(--bg-secondary);
+    border-radius: var(--radius-md);
+    padding: 16px;
+    margin-bottom: 20px;
+}
+
+.route-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.route-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.route-icon.pickup {
+    background: rgba(0, 200, 83, 0.1);
+    color: var(--driver-primary);
+}
+
+.route-icon.drop {
+    background: rgba(255, 59, 48, 0.1);
+    color: var(--danger-color);
+}
+
+.route-details {
+    flex: 1;
+}
+
+.route-label {
+    display: block;
+    font-size: 12px;
+    color: var(--text-light);
+    margin-bottom: 4px;
+}
+
+.route-address {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.route-divider {
+    width: 2px;
+    height: 24px;
+    background: var(--border-color);
+    margin: 8px 0 8px 15px;
+}
+
+.btn-trip-action {
+    margin-bottom: 12px;
+}
+
+.btn-cancel-trip {
+    width: 100%;
+    padding: 14px 24px;
+    background: transparent;
+    color: var(--danger-color);
+    border: 2px solid var(--danger-color);
+    border-radius: var(--radius-md);
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-cancel-trip:hover {
+    background: var(--danger-color);
+    color: white;
+}
+
+/* ==================== TRIP COMPLETE SHEET ==================== */
+.complete-icon {
+    width: 80px;
+    height: 80px;
+    background: var(--driver-primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 24px;
+}
+
+.complete-icon i {
+    font-size: 40px;
+    color: white;
+}
+
+.complete-sheet h2 {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 32px;
+}
+
+.complete-earnings {
+    text-align: center;
+    padding: 24px;
+    background: linear-gradient(135deg, var(--driver-primary) 0%, var(--driver-secondary) 100%);
+    border-radius: var(--radius-lg);
+    color: white;
+    margin-bottom: 24px;
+}
+
+.complete-label {
+    display: block;
+    font-size: 14px;
+    opacity: 0.9;
+    margin-bottom: 8px;
+}
+
+.complete-amount {
+    display: block;
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.complete-details {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.complete-detail-item {
+    flex: 1;
+    text-align: center;
+    padding: 16px;
+    background: var(--bg-secondary);
+    border-radius: var(--radius-md);
+}
+
+.detail-label {
+    display: block;
+    font-size: 13px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+}
+
+.detail-value {
+    display: block;
+    font-size: 20px;
+    font-weight: 700;
+}

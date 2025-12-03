@@ -1,0 +1,41 @@
+/* ==================== DRIVER MAP MARKER ==================== */
+.driver-location-marker .pulse-marker {
+    width: 30px;
+    height: 30px;
+    background: var(--driver-primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 14px;
+    position: relative;
+    box-shadow: 0 2px 8px rgba(0, 200, 83, 0.4);
+}
+
+.driver-location-marker .pulse-marker::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: var(--driver-primary);
+    opacity: 0.4;
+    animation: pulse 2s infinite;
+}
+
+/* ==================== MAP CONTAINER ==================== */
+.map-container {
+    position: absolute;
+    top: 60px;
+    /* Below top bar */
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1;
+}
+
+#map {
+    width: 100%;
+    height: 100%;
+}

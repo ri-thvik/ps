@@ -1,0 +1,687 @@
+{"level":"info","message":"Server running in development mode on port 5000","timestamp":"2025-11-27T06:55:52.908Z"}
+{"level":"info","message":"Redis Connected","timestamp":"2025-11-27T06:55:52.928Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-27T06:55:52.939Z"}
+{"level":"info","message":"Server running in development mode on port 5000","timestamp":"2025-11-27T07:07:23.807Z"}
+{"level":"info","message":"Redis Connected","timestamp":"2025-11-27T07:07:23.826Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-27T07:07:23.908Z"}
+{"level":"info","message":"Redis Connected","timestamp":"2025-11-27T07:07:38.351Z"}
+{"level":"info","message":"Redis Connected","timestamp":"2025-11-27T07:07:38.520Z"}
+{"level":"info","message":"Redis Connected","timestamp":"2025-11-27T07:07:38.733Z"}
+{"level":"info","message":"Redis Connected","timestamp":"2025-11-27T07:07:38.983Z"}
+{"level":"info","message":"Redis Connected","timestamp":"2025-11-27T07:07:44.485Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:07:47.907Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:07:48.276Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:07:48.695Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:07:49.160Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:07:49.669Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:07:50.229Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:07:50.838Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:07:51.494Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:07:52.203Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:07:52.965Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:07:53.773Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:07:54.629Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:07:55.548Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:07:56.514Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:07:57.533Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:07:58.597Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:07:59.721Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:00.885Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:02.112Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:03.381Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:04.701Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:06.077Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:07.490Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:08.953Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:10.462Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:12.027Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:13.632Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:15.298Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:17.006Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:18.765Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:20.572Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:22.438Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:24.350Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:26.306Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:28.322Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:30.331Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:32.337Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:34.345Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:36.356Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:38.368Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:40.376Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:42.390Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:44.403Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:46.418Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:48.433Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:50.450Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:52.466Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:54.475Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:56.491Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:08:58.502Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:09:00.512Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:09:02.523Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:09:04.533Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:09:06.540Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:09:08.552Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:09:10.567Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:09:12.576Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:09:14.590Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:09:16.601Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:09:18.610Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:09:20.619Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:09:22.624Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:09:24.643Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:09:26.651Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:09:28.660Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:09:30.675Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:09:32.684Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:09:34.693Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:09:36.709Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:09:38.714Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:09:40.728Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:09:42.740Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:09:44.752Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:09:46.764Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:09:48.772Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:09:50.785Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:09:52.792Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:09:54.794Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:09:56.808Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:09:58.821Z"}
+{"level":"info","message":"Server running in development mode on port 5000","timestamp":"2025-11-27T07:10:09.634Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:10:09.647Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-27T07:10:09.655Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:10:09.711Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:10:09.822Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:10:09.976Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:10:10.192Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:10:10.453Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:10:10.767Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:10:11.125Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:10:11.542Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:10:12.008Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:10:12.521Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:10:13.081Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:10:13.691Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:10:14.356Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:10:15.071Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:10:15.832Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:10:16.638Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:10:17.493Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:10:18.412Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:10:19.378Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:10:20.389Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:10:21.444Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:10:22.562Z"}
+{"level":"info","message":"Server running in development mode on port 5000","timestamp":"2025-11-27T07:12:40.946Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:12:40.962Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-27T07:12:40.976Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:12:41.020Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:12:41.136Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:12:41.291Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:12:41.508Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:12:41.771Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:12:42.081Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:12:42.434Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:12:42.850Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:12:43.312Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:12:43.823Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:12:44.381Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:12:44.990Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:12:45.644Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:12:46.361Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:12:47.124Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:12:47.935Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:12:48.791Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:12:49.694Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:12:50.658Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:12:51.668Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:12:52.725Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:12:53.833Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:12:54.996Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:12:56.203Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:12:57.461Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:12:58.769Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:00.126Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:01.543Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:03.006Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:04.512Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:06.071Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:07.683Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:09.346Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:11.062Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:12.815Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:14.622Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:16.491Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:18.405Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:20.366Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:22.370Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:24.383Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:26.391Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:28.401Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:30.411Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:32.418Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:34.441Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:36.450Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:38.462Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:40.484Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:42.493Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:44.501Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:46.516Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:48.533Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:50.548Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:52.558Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:54.565Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:56.578Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:13:58.589Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:14:00.595Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:14:02.606Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:14:04.612Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:14:06.622Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:14:08.627Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:14:10.637Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:14:12.649Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:14:14.668Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:14:16.672Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:14:18.684Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:14:20.696Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:14:22.706Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:14:24.714Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:14:26.731Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:14:28.739Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:14:30.742Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:14:32.751Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:14:34.757Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:14:36.764Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:14:38.769Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:14:40.776Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:14:42.794Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:14:44.810Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:14:46.826Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:14:48.835Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:14:50.844Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:14:52.859Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:14:54.865Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:14:56.869Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T07:14:58.875Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:29:57.707Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:29:59.723Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:30:01.759Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:30:03.771Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:30:05.786Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:30:07.790Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:30:09.807Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:30:11.831Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:30:13.846Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:30:15.859Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:30:17.872Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:30:19.880Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:30:21.897Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:30:23.916Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:30:25.924Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:30:27.929Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:30:29.940Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:30:31.953Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:30:33.970Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:30:35.979Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:30:37.988Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:30:39.996Z"}
+{"level":"info","message":"Server running in development mode on port 5000","timestamp":"2025-11-27T08:30:43.605Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:30:43.624Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-27T08:30:43.636Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:30:43.682Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:30:43.790Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:30:43.946Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:30:44.165Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:30:44.430Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:30:44.738Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:30:45.099Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:30:45.517Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T08:30:45.973Z"}
+{"level":"info","message":"Server running in development mode on port 5000","timestamp":"2025-11-27T10:14:15.473Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:15.482Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-27T10:14:15.488Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:15.535Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:15.645Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:15.798Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:16.004Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:16.266Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:16.577Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:16.937Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:17.346Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:17.810Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:18.324Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:18.878Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:19.485Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:20.147Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:20.851Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:21.610Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:22.422Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:23.284Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:24.201Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:25.161Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:26.173Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:27.231Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:28.334Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:29.500Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:30.709Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:31.966Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:33.277Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:34.644Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:36.050Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:37.515Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:39.025Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:40.589Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:42.205Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:43.874Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:45.593Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:47.356Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:49.163Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:51.021Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:52.935Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:54.888Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:56.903Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:14:58.918Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:15:00.922Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:15:02.937Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:15:04.944Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:15:06.955Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:15:08.960Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:15:10.979Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:15:12.988Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:15:15.005Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:15:17.018Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:15:19.030Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:15:21.043Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:15:23.056Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:15:25.071Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:15:27.077Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:15:29.093Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:15:31.110Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:15:33.124Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:15:35.136Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:15:37.152Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:15:39.169Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:15:41.184Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:15:43.195Z"}
+{"level":"error","message":"Redis Error: ","timestamp":"2025-11-27T10:15:45.206Z"}
+{"level":"info","message":"Server running in development mode on port 5000","timestamp":"2025-11-27T10:15:45.946Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-11-27T10:15:45.953Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-27T10:15:45.958Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-11-27T10:15:46.017Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-11-27T10:15:46.128Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-11-27T10:15:46.283Z"}
+{"level":"warn","message":"Redis connection failed - running without cache","timestamp":"2025-11-27T10:15:46.284Z"}
+{"level":"info","message":"Server running in development mode on port 5000","timestamp":"2025-11-27T10:20:15.597Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-11-27T10:20:15.603Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-11-27T10:20:15.609Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-11-27T10:20:15.671Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-11-27T10:20:15.779Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-11-27T10:20:15.934Z"}
+{"level":"warn","message":"Redis connection failed - running without cache","timestamp":"2025-11-27T10:20:15.935Z"}
+{"level":"info","message":"Server running in development mode on port 5000","timestamp":"2025-12-02T10:37:20.433Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T10:37:20.448Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-12-02T10:37:20.488Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T10:37:20.504Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T10:37:20.621Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T10:37:20.777Z"}
+{"level":"warn","message":"Redis connection failed - running without cache","timestamp":"2025-12-02T10:37:20.779Z"}
+{"level":"info","message":"New client connected: GBhE39onaHkKmFz4AAAB","timestamp":"2025-12-02T10:37:51.021Z"}
+{"level":"info","message":"Socket GBhE39onaHkKmFz4AAAB joined room rider:undefined","timestamp":"2025-12-02T10:37:51.035Z"}
+{"level":"info","message":"New client connected: vt0zKBIjU2m-u07YAAAD","timestamp":"2025-12-02T10:38:46.719Z"}
+{"level":"info","message":"Socket vt0zKBIjU2m-u07YAAAD joined room rider:undefined","timestamp":"2025-12-02T10:38:46.727Z"}
+{"level":"info","message":"No drivers found for trip 692ec1f2f997f979824cec5b","timestamp":"2025-12-02T10:39:47.042Z"}
+{"level":"info","message":"Client disconnected: vt0zKBIjU2m-u07YAAAD","timestamp":"2025-12-02T10:40:13.031Z"}
+{"level":"error","message":"Auth error: jwt expired","timestamp":"2025-12-02T10:58:44.563Z"}
+{"level":"info","message":"Server running in development mode on port 5000","timestamp":"2025-12-02T14:11:29.583Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T14:11:29.596Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-12-02T14:11:29.604Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T14:11:29.657Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T14:11:29.765Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T14:11:29.922Z"}
+{"level":"warn","message":"Redis connection failed - running without cache","timestamp":"2025-12-02T14:11:29.923Z"}
+{"level":"error","message":"Auth error: jwt expired","timestamp":"2025-12-02T14:11:54.778Z"}
+{"level":"info","message":"New client connected: NVdVtiCdaFCWuylWAAAB","timestamp":"2025-12-02T14:29:36.818Z"}
+{"level":"info","message":"Socket NVdVtiCdaFCWuylWAAAB joined room rider:undefined","timestamp":"2025-12-02T14:29:36.837Z"}
+{"level":"info","message":"No drivers found for trip 692ef825d24b0e09f3fd171e","timestamp":"2025-12-02T14:31:01.802Z"}
+{"level":"error","message":"Auth error: jwt expired","timestamp":"2025-12-02T14:31:13.264Z"}
+{"level":"info","message":"New client connected: MbYVHnMqqyyl4hntAAAD","timestamp":"2025-12-02T14:31:58.722Z"}
+{"level":"info","message":"Socket MbYVHnMqqyyl4hntAAAD joined room rider:undefined","timestamp":"2025-12-02T14:31:58.733Z"}
+{"level":"info","message":"No drivers found for trip 692ef88dd24b0e09f3fd1728","timestamp":"2025-12-02T14:32:45.476Z"}
+{"level":"error","message":"Can't extract geo keys: { _id: ObjectId('692ef8a0d24b0e09f3fd1733'), userId: ObjectId('692ef8a0d24b0e09f3fd172e'), vehicleType: \"auto\", vehicleNumber: \"KA 00 XX 0000\", vehicleModel: \"Default Auto\", location: { type: \"Point\" }, status: \"offline\", metrics: { totalTrips: 0, acceptedTrips: 0, rejectedTrips: 0, cancelledTrips: 0, acceptanceRate: 1, cancellationRate: 0, avgRating: 5, totalEarnings: 0, idleMinutes: 0 }, serviceArea: { type: \"Polygon\", coordinates: [] }, isVerified: false, isActive: false, createdAt: new Date(1764685984700), updatedAt: new Date(1764685984700), __v: 0 }  Point must be an array or object, instead got type missing","timestamp":"2025-12-02T14:33:04.737Z"}
+{"level":"info","message":"New client connected: ngnVv4cT0w51-ScnAAAF","timestamp":"2025-12-02T14:33:58.177Z"}
+{"level":"info","message":"Socket ngnVv4cT0w51-ScnAAAF joined room driver:692ef8a0d24b0e09f3fd172e","timestamp":"2025-12-02T14:33:58.189Z"}
+{"level":"info","message":"New client connected: 0ZHV8JzfXWdgFyudAAAH","timestamp":"2025-12-02T14:35:35.967Z"}
+{"level":"info","message":"Socket 0ZHV8JzfXWdgFyudAAAH joined room rider:692ef85ed24b0e09f3fd1724","timestamp":"2025-12-02T14:35:35.975Z"}
+{"level":"info","message":"Client disconnected: 0ZHV8JzfXWdgFyudAAAH","timestamp":"2025-12-02T14:35:47.645Z"}
+{"level":"info","message":"Client disconnected: ngnVv4cT0w51-ScnAAAF","timestamp":"2025-12-02T14:36:08.973Z"}
+{"level":"info","message":"Client disconnected: NVdVtiCdaFCWuylWAAAB","timestamp":"2025-12-02T14:36:34.322Z"}
+{"level":"info","message":"Client disconnected: MbYVHnMqqyyl4hntAAAD","timestamp":"2025-12-02T14:38:33.844Z"}
+{"level":"info","message":"Server running in development mode on port 5000","timestamp":"2025-12-02T15:03:20.335Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T15:03:20.342Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-12-02T15:03:20.361Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T15:03:20.408Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T15:03:20.518Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T15:03:20.671Z"}
+{"level":"warn","message":"Redis connection failed - running without cache","timestamp":"2025-12-02T15:03:20.672Z"}
+{"level":"error","message":"Auth error: jwt expired","timestamp":"2025-12-02T15:03:26.267Z"}
+{"level":"error","message":"Auth error: jwt expired","timestamp":"2025-12-02T15:05:26.967Z"}
+{"level":"error","message":"Auth error: jwt expired","timestamp":"2025-12-02T15:05:27.623Z"}
+{"level":"info","message":"New client connected: FOilFifJd5hLMeghAAAB","timestamp":"2025-12-02T15:05:34.081Z"}
+{"level":"info","message":"Socket FOilFifJd5hLMeghAAAB joined room rider:undefined","timestamp":"2025-12-02T15:05:34.091Z"}
+{"level":"info","message":"Ride requested: 692f006593708b32367a9758","timestamp":"2025-12-02T15:06:13.487Z"}
+{"level":"info","message":"No drivers found for trip 692f006593708b32367a9758","timestamp":"2025-12-02T15:06:13.511Z"}
+{"level":"info","message":"Found 0 nearby drivers","timestamp":"2025-12-02T15:06:13.513Z"}
+{"level":"error","message":"Auth error: jwt malformed","timestamp":"2025-12-02T15:08:13.457Z"}
+{"level":"error","message":"Auth error: jwt malformed","timestamp":"2025-12-02T15:10:56.705Z"}
+{"level":"error","message":"Auth error: jwt malformed","timestamp":"2025-12-02T15:10:58.565Z"}
+{"level":"error","message":"Auth error: jwt malformed","timestamp":"2025-12-02T15:10:59.389Z"}
+{"level":"error","message":"Auth error: jwt malformed","timestamp":"2025-12-02T15:10:59.707Z"}
+{"level":"error","message":"Auth error: jwt malformed","timestamp":"2025-12-02T15:10:59.903Z"}
+{"level":"error","message":"Auth error: jwt malformed","timestamp":"2025-12-02T15:11:00.120Z"}
+{"level":"error","message":"Auth error: jwt expired","timestamp":"2025-12-02T15:13:58.447Z"}
+{"level":"error","message":"Auth error: jwt malformed","timestamp":"2025-12-02T15:14:02.656Z"}
+{"level":"error","message":"Auth error: jwt malformed","timestamp":"2025-12-02T15:14:09.389Z"}
+{"level":"error","message":"Auth error: jwt malformed","timestamp":"2025-12-02T15:14:26.664Z"}
+{"level":"info","message":"Client disconnected: FOilFifJd5hLMeghAAAB","timestamp":"2025-12-02T15:15:25.317Z"}
+{"level":"info","message":"New client connected: jnoPj9QPqsfcR3OlAAAD","timestamp":"2025-12-02T15:15:35.925Z"}
+{"level":"info","message":"Socket jnoPj9QPqsfcR3OlAAAD joined room rider:undefined","timestamp":"2025-12-02T15:15:35.942Z"}
+{"level":"info","message":"Client disconnected: jnoPj9QPqsfcR3OlAAAD","timestamp":"2025-12-02T15:16:13.578Z"}
+{"level":"info","message":"New client connected: hFrArh-fyaT7ofeCAAAG","timestamp":"2025-12-02T15:21:46.948Z"}
+{"level":"info","message":"Socket hFrArh-fyaT7ofeCAAAG joined room rider:undefined","timestamp":"2025-12-02T15:21:46.952Z"}
+{"level":"error","message":"Can't extract geo keys: { _id: ObjectId('692f06f893708b32367a9771'), userId: ObjectId('692f06f893708b32367a976c'), vehicleType: \"auto\", vehicleNumber: \"KA 00 XX 0000\", vehicleModel: \"Default Auto\", location: { type: \"Point\" }, status: \"offline\", metrics: { totalTrips: 0, acceptedTrips: 0, rejectedTrips: 0, cancelledTrips: 0, acceptanceRate: 1, cancellationRate: 0, avgRating: 5, totalEarnings: 0, idleMinutes: 0 }, serviceArea: { type: \"Polygon\", coordinates: [] }, isVerified: false, isActive: false, createdAt: new Date(1764689656319), updatedAt: new Date(1764689656319), __v: 0 }  Point must be an array or object, instead got type missing","timestamp":"2025-12-02T15:34:16.357Z"}
+{"level":"info","message":"New client connected: pqCOkkmKjmJeuB20AAAI","timestamp":"2025-12-02T15:35:28.040Z"}
+{"level":"info","message":"Socket pqCOkkmKjmJeuB20AAAI joined room driver:692f06f893708b32367a976c","timestamp":"2025-12-02T15:35:28.059Z"}
+{"level":"info","message":"New client connected: fwHH4_eesUnSCu1-AAAK","timestamp":"2025-12-02T15:35:46.773Z"}
+{"level":"info","message":"Socket fwHH4_eesUnSCu1-AAAK joined room driver:test-driver-123","timestamp":"2025-12-02T15:35:46.787Z"}
+{"level":"error","message":"Auth error: jwt malformed","timestamp":"2025-12-02T15:36:01.206Z"}
+{"level":"error","message":"Auth error: jwt malformed","timestamp":"2025-12-02T15:36:26.783Z"}
+{"level":"error","message":"Auth error: jwt malformed","timestamp":"2025-12-02T15:36:48.114Z"}
+{"level":"error","message":"Auth error: jwt malformed","timestamp":"2025-12-02T15:39:22.261Z"}
+{"level":"error","message":"Auth error: jwt malformed","timestamp":"2025-12-02T15:39:43.435Z"}
+{"level":"error","message":"Auth error: jwt malformed","timestamp":"2025-12-02T15:39:43.655Z"}
+{"level":"info","message":"New client connected: _WoBr2R1eOrWcUtVAAAM","timestamp":"2025-12-02T15:40:02.246Z"}
+{"level":"info","message":"Socket _WoBr2R1eOrWcUtVAAAM joined room driver:test-driver-123","timestamp":"2025-12-02T15:40:02.301Z"}
+{"level":"error","message":"Auth error: jwt malformed","timestamp":"2025-12-02T15:40:08.816Z"}
+{"level":"info","message":"New client connected: vxNfaLhZ656mrU93AAAO","timestamp":"2025-12-02T15:40:41.558Z"}
+{"level":"info","message":"Socket vxNfaLhZ656mrU93AAAO joined room driver:test-driver-123","timestamp":"2025-12-02T15:40:41.631Z"}
+{"level":"error","message":"Auth error: jwt expired","timestamp":"2025-12-02T15:41:07.473Z"}
+{"level":"info","message":"Client disconnected: hFrArh-fyaT7ofeCAAAG","timestamp":"2025-12-02T15:41:11.745Z"}
+{"level":"error","message":"Auth error: jwt expired","timestamp":"2025-12-02T15:41:13.930Z"}
+{"level":"info","message":"New client connected: Zm6m3jmhE_M1h0EXAAAQ","timestamp":"2025-12-02T15:41:18.416Z"}
+{"level":"info","message":"Socket Zm6m3jmhE_M1h0EXAAAQ joined room rider:undefined","timestamp":"2025-12-02T15:41:18.425Z"}
+{"level":"info","message":"Ride requested: 692f08b293708b32367a9778","timestamp":"2025-12-02T15:41:38.778Z"}
+{"level":"info","message":"No drivers found for trip 692f08b293708b32367a9778","timestamp":"2025-12-02T15:41:38.781Z"}
+{"level":"info","message":"Found 0 nearby drivers","timestamp":"2025-12-02T15:41:38.783Z"}
+{"level":"info","message":"Client disconnected: fwHH4_eesUnSCu1-AAAK","timestamp":"2025-12-02T15:42:07.147Z"}
+{"level":"info","message":"Client disconnected: pqCOkkmKjmJeuB20AAAI","timestamp":"2025-12-02T15:42:07.149Z"}
+{"level":"info","message":"Client disconnected: vxNfaLhZ656mrU93AAAO","timestamp":"2025-12-02T15:42:07.154Z"}
+{"level":"info","message":"Client disconnected: _WoBr2R1eOrWcUtVAAAM","timestamp":"2025-12-02T15:42:07.156Z"}
+{"level":"error","message":"Auth error: jwt expired","timestamp":"2025-12-02T15:56:14.832Z"}
+{"level":"error","message":"Can't extract geo keys: { _id: ObjectId('692f0c9e93708b32367a978e'), userId: ObjectId('692f0c9e93708b32367a9789'), vehicleType: \"auto\", vehicleNumber: \"KA 00 XX 0000\", vehicleModel: \"Default Auto\", location: { type: \"Point\" }, status: \"offline\", metrics: { totalTrips: 0, acceptedTrips: 0, rejectedTrips: 0, cancelledTrips: 0, acceptanceRate: 1, cancellationRate: 0, avgRating: 5, totalEarnings: 0, idleMinutes: 0 }, serviceArea: { type: \"Polygon\", coordinates: [] }, isVerified: false, isActive: false, createdAt: new Date(1764691102622), updatedAt: new Date(1764691102622), __v: 0 }  Point must be an array or object, instead got type missing","timestamp":"2025-12-02T15:58:22.628Z"}
+{"level":"error","message":"Can't extract geo keys: { _id: ObjectId('692f0f0893708b32367a97ae'), userId: ObjectId('692f0e6893708b32367a97a1'), vehicleType: \"auto\", vehicleNumber: \"KA01AB1234\", vehicleModel: \"Bajaj RE\", vehicleColor: \"Yellow\", location: { type: \"Point\" }, status: \"offline\", metrics: { totalTrips: 0, acceptedTrips: 0, rejectedTrips: 0, cancelledTrips: 0, acceptanceRate: 1, cancellationRate: 0, avgRating: 5, totalEarnings: 0, idleMinutes: 0 }, serviceArea: { type: \"Polygon\", coordinates: [] }, isVerified: false, isActive: false, createdAt: new Date(1764691720758), updatedAt: new Date(1764691720758), __v: 0 }  Point must be an array or object, instead got type missing","timestamp":"2025-12-02T16:08:40.760Z"}
+{"level":"info","message":"New client connected: 69qK2SLD4hhTqdJHAAAS","timestamp":"2025-12-02T16:09:11.137Z"}
+{"level":"info","message":"Socket 69qK2SLD4hhTqdJHAAAS joined room driver:692f0e6893708b32367a97a1","timestamp":"2025-12-02T16:09:11.154Z"}
+{"level":"info","message":"Client disconnected: 69qK2SLD4hhTqdJHAAAS","timestamp":"2025-12-02T16:09:24.650Z"}
+{"level":"info","message":"New client connected: m6-mQrKDOgE221PhAAAU","timestamp":"2025-12-02T16:09:26.705Z"}
+{"level":"info","message":"Socket m6-mQrKDOgE221PhAAAU joined room driver:692f0e6893708b32367a97a1","timestamp":"2025-12-02T16:09:26.711Z"}
+{"level":"info","message":"Client disconnected: m6-mQrKDOgE221PhAAAU","timestamp":"2025-12-02T16:09:58.672Z"}
+{"level":"info","message":"New client connected: BIsHGej7uZ1Q1xG9AAAW","timestamp":"2025-12-02T16:10:00.737Z"}
+{"level":"info","message":"Socket BIsHGej7uZ1Q1xG9AAAW joined room driver:692f0e6893708b32367a97a1","timestamp":"2025-12-02T16:10:00.743Z"}
+{"level":"info","message":"Client disconnected: BIsHGej7uZ1Q1xG9AAAW","timestamp":"2025-12-02T16:12:16.401Z"}
+{"level":"info","message":"Server running in development mode on port 5000","timestamp":"2025-12-02T16:14:31.953Z"}
+{"level":"info","message":"New client connected: e-845DP63LW5xsdCAAAB","timestamp":"2025-12-02T16:14:31.992Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:14:31.994Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-12-02T16:14:32.009Z"}
+{"level":"info","message":"Socket e-845DP63LW5xsdCAAAB joined room rider:undefined","timestamp":"2025-12-02T16:14:32.027Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:14:32.068Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:14:32.175Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:14:32.330Z"}
+{"level":"warn","message":"Redis connection failed - running without cache","timestamp":"2025-12-02T16:14:32.331Z"}
+{"level":"info","message":"Server running in development mode on port 5000","timestamp":"2025-12-02T16:15:07.951Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:15:07.958Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-12-02T16:15:07.963Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:15:08.013Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:15:08.121Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:15:08.276Z"}
+{"level":"warn","message":"Redis connection failed - running without cache","timestamp":"2025-12-02T16:15:08.277Z"}
+{"level":"info","message":"New client connected: K2KWSIghIatoZ88EAAAB","timestamp":"2025-12-02T16:15:08.950Z"}
+{"level":"info","message":"Socket K2KWSIghIatoZ88EAAAB joined room rider:undefined","timestamp":"2025-12-02T16:15:08.958Z"}
+{"level":"info","message":"Server running in development mode on port 5000","timestamp":"2025-12-02T16:17:17.092Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:17:17.104Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-12-02T16:17:17.112Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:17:17.164Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:17:17.275Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:17:17.429Z"}
+{"level":"warn","message":"Redis connection failed - running without cache","timestamp":"2025-12-02T16:17:17.430Z"}
+{"level":"info","message":"New client connected: dTJwZYlb7X15v16CAAAB","timestamp":"2025-12-02T16:17:17.953Z"}
+{"level":"info","message":"Socket dTJwZYlb7X15v16CAAAB joined room rider:undefined","timestamp":"2025-12-02T16:17:17.964Z"}
+{"level":"error","message":"Auth error: jwt expired","timestamp":"2025-12-02T16:18:45.937Z"}
+{"level":"info","message":"Client disconnected: dTJwZYlb7X15v16CAAAB","timestamp":"2025-12-02T16:19:27.360Z"}
+{"level":"error","message":"Auth error: jwt expired","timestamp":"2025-12-02T16:19:29.925Z"}
+{"level":"info","message":"Server running in development mode on port 5000","timestamp":"2025-12-02T16:26:17.696Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:26:17.718Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-12-02T16:26:17.728Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:26:17.788Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:26:17.896Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:26:18.055Z"}
+{"level":"warn","message":"Redis connection failed - running without cache","timestamp":"2025-12-02T16:26:18.067Z"}
+{"level":"info","message":"Server running in development mode on port 5000","timestamp":"2025-12-02T16:26:19.884Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:26:19.900Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-12-02T16:26:19.909Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:26:19.969Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:26:20.076Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:26:20.232Z"}
+{"level":"warn","message":"Redis connection failed - running without cache","timestamp":"2025-12-02T16:26:20.233Z"}
+{"level":"info","message":"Server running in development mode on port 5000","timestamp":"2025-12-02T16:27:09.523Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:27:09.531Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-12-02T16:27:09.535Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:27:09.592Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:27:09.698Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:27:09.852Z"}
+{"level":"warn","message":"Redis connection failed - running without cache","timestamp":"2025-12-02T16:27:09.854Z"}
+{"level":"info","message":"New client connected: sw7Pu4GQqeiQIUM_AAAB","timestamp":"2025-12-02T16:34:05.352Z"}
+{"level":"info","message":"Socket sw7Pu4GQqeiQIUM_AAAB joined room rider:undefined","timestamp":"2025-12-02T16:34:05.389Z"}
+{"level":"info","message":"New client connected: eCrpGcAb6zqdlyf6AAAD","timestamp":"2025-12-02T16:34:59.859Z"}
+{"level":"info","message":"Socket eCrpGcAb6zqdlyf6AAAD joined room rider:undefined","timestamp":"2025-12-02T16:34:59.865Z"}
+{"level":"info","message":"Ride requested: 692f1545bd56abf7d04b6b6f","timestamp":"2025-12-02T16:35:17.481Z"}
+{"level":"info","message":"Found 0 nearby drivers","timestamp":"2025-12-02T16:35:17.492Z"}
+{"level":"info","message":"No drivers found for trip 692f1545bd56abf7d04b6b6f","timestamp":"2025-12-02T16:35:17.495Z"}
+{"level":"info","message":"New client connected: qLKUqYt0H9w12gtFAAAF","timestamp":"2025-12-02T16:38:49.912Z"}
+{"level":"info","message":"Socket qLKUqYt0H9w12gtFAAAF joined room rider:692f1533bd56abf7d04b6b6b","timestamp":"2025-12-02T16:38:49.922Z"}
+{"level":"info","message":"Client disconnected: qLKUqYt0H9w12gtFAAAF","timestamp":"2025-12-02T16:38:54.103Z"}
+{"level":"error","message":"Can't extract geo keys: { _id: ObjectId('692f1635bd56abf7d04b6b81'), userId: ObjectId('692f1635bd56abf7d04b6b7c'), vehicleType: \"auto\", vehicleNumber: \"KA 00 XX 0000\", vehicleModel: \"Default Auto\", location: { type: \"Point\" }, status: \"offline\", metrics: { totalTrips: 0, acceptedTrips: 0, rejectedTrips: 0, cancelledTrips: 0, acceptanceRate: 1, cancellationRate: 0, avgRating: 5, totalEarnings: 0, idleMinutes: 0 }, serviceArea: { type: \"Polygon\", coordinates: [] }, isVerified: false, isActive: false, createdAt: new Date(1764693557470), updatedAt: new Date(1764693557470), __v: 0 }  Point must be an array or object, instead got type missing","timestamp":"2025-12-02T16:39:17.475Z"}
+{"level":"info","message":"New client connected: HPuTvj6XMoHHcbXcAAAH","timestamp":"2025-12-02T16:43:09.329Z"}
+{"level":"info","message":"Socket HPuTvj6XMoHHcbXcAAAH joined room rider:692ec1b6f997f979824cec57","timestamp":"2025-12-02T16:43:09.343Z"}
+{"level":"info","message":"Client disconnected: HPuTvj6XMoHHcbXcAAAH","timestamp":"2025-12-02T16:44:20.463Z"}
+{"level":"info","message":"Client disconnected: sw7Pu4GQqeiQIUM_AAAB","timestamp":"2025-12-02T16:44:20.465Z"}
+{"level":"info","message":"Client disconnected: eCrpGcAb6zqdlyf6AAAD","timestamp":"2025-12-02T16:44:30.225Z"}
+{"level":"info","message":"New client connected: b90xuyyrl05AVXQ8AAAJ","timestamp":"2025-12-02T16:44:32.965Z"}
+{"level":"info","message":"Socket b90xuyyrl05AVXQ8AAAJ joined room rider:692f1533bd56abf7d04b6b6b","timestamp":"2025-12-02T16:44:32.978Z"}
+{"level":"info","message":"Server running in development mode on port 5000","timestamp":"2025-12-02T16:47:00.471Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:47:00.485Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-12-02T16:47:00.493Z"}
+{"level":"info","message":"New client connected: aqwAI61zCULZKcGmAAAB","timestamp":"2025-12-02T16:47:00.527Z"}
+{"level":"info","message":"Socket aqwAI61zCULZKcGmAAAB joined room rider:692f1533bd56abf7d04b6b6b","timestamp":"2025-12-02T16:47:00.544Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:47:00.552Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:47:00.656Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:47:00.809Z"}
+{"level":"warn","message":"Redis connection failed - running without cache","timestamp":"2025-12-02T16:47:00.810Z"}
+{"level":"error","message":"Can't extract geo keys: { _id: ObjectId('692f1841ba238bd7cc14efe2'), userId: ObjectId('692f1841ba238bd7cc14efdd'), vehicleType: \"auto\", vehicleNumber: \"KA 00 XX 0000\", vehicleModel: \"Default Auto\", location: { type: \"Point\" }, status: \"offline\", metrics: { totalTrips: 0, acceptedTrips: 0, rejectedTrips: 0, cancelledTrips: 0, acceptanceRate: 1, cancellationRate: 0, avgRating: 5, totalEarnings: 0, idleMinutes: 0 }, serviceArea: { type: \"Polygon\", coordinates: [] }, isVerified: false, isActive: false, createdAt: new Date(1764694081640), updatedAt: new Date(1764694081640), __v: 0 }  Point must be an array or object, instead got type missing","timestamp":"2025-12-02T16:48:01.643Z"}
+{"level":"info","message":"Ride requested: 692f18aaba238bd7cc14efee","timestamp":"2025-12-02T16:49:46.862Z"}
+{"level":"info","message":"No drivers found for trip 692f18aaba238bd7cc14efee","timestamp":"2025-12-02T16:49:46.866Z"}
+{"level":"info","message":"Found 0 nearby drivers","timestamp":"2025-12-02T16:49:46.867Z"}
+{"level":"info","message":"Server running in development mode on port 5000","timestamp":"2025-12-02T16:50:17.622Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:50:17.629Z"}
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-12-02T16:50:17.634Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:50:17.694Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:50:17.802Z"}
+{"level":"warn","message":"Redis not available - running without cache","timestamp":"2025-12-02T16:50:17.960Z"}
+{"level":"warn","message":"Redis connection failed - running without cache","timestamp":"2025-12-02T16:50:17.961Z"}
+{"level":"info","message":"New client connected: 72JQuVa6WsU2C6mOAAAB","timestamp":"2025-12-02T16:50:18.961Z"}
+{"level":"info","message":"Socket 72JQuVa6WsU2C6mOAAAB joined room rider:692f1533bd56abf7d04b6b6b","timestamp":"2025-12-02T16:50:18.977Z"}
+{"level":"error","message":"Auth error: jwt expired","timestamp":"2025-12-02T16:51:03.083Z"}
+{"level":"info","message":"New client connected: D3AH_QRuam3j3v57AAAD","timestamp":"2025-12-02T16:51:17.346Z"}
+{"level":"info","message":"Socket D3AH_QRuam3j3v57AAAD joined room driver:692f1905cdbccf3c26e97cf5","timestamp":"2025-12-02T16:51:17.359Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:51:28.982Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:51:31.922Z"}
+{"level":"error","message":"Auth error: jwt expired","timestamp":"2025-12-02T16:51:32.714Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:51:34.922Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:51:37.935Z"}
+{"level":"info","message":"Client disconnected: 72JQuVa6WsU2C6mOAAAB","timestamp":"2025-12-02T16:51:38.228Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:51:40.112Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:51:42.954Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:51:45.957Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:51:49.921Z"}
+{"level":"info","message":"New client connected: vRTBgOPNtBfId4lGAAAF","timestamp":"2025-12-02T16:51:50.578Z"}
+{"level":"info","message":"Socket vRTBgOPNtBfId4lGAAAF joined room rider:undefined","timestamp":"2025-12-02T16:51:50.588Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:51:52.920Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:51:55.920Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:51:58.927Z"}
+{"level":"info","message":"Ride requested: 692f1931cdbccf3c26e97d15","timestamp":"2025-12-02T16:52:01.302Z"}
+{"level":"info","message":"No drivers found for trip 692f1931cdbccf3c26e97d15","timestamp":"2025-12-02T16:52:01.308Z"}
+{"level":"info","message":"Found 1 nearby drivers","timestamp":"2025-12-02T16:52:01.311Z"}
+{"level":"info","message":"Sent request to driver 692f1905cdbccf3c26e97cf5","timestamp":"2025-12-02T16:52:01.313Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:52:01.979Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:52:03.951Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:52:06.951Z"}
+{"level":"info","message":"Driver 692f1905cdbccf3c26e97cf5 accepted trip 692f1931cdbccf3c26e97d15","timestamp":"2025-12-02T16:52:09.160Z"}
+{"level":"info","message":"Driver 692f1905cdbccf3c26e97cf5 accepted trip 692f1931cdbccf3c26e97d15","timestamp":"2025-12-02T16:52:09.163Z"}
+{"level":"info","message":"Notified rider 692ec17ef997f979824cec52 of driver assignment","timestamp":"2025-12-02T16:52:09.170Z"}
+{"level":"info","message":"Client disconnected: vRTBgOPNtBfId4lGAAAF","timestamp":"2025-12-02T16:52:35.574Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:52:48.602Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:52:48.947Z"}
+{"level":"info","message":"New client connected: 6qFCrP6k1JIDYx-HAAAH","timestamp":"2025-12-02T16:52:49.930Z"}
+{"level":"info","message":"Socket 6qFCrP6k1JIDYx-HAAAH joined room rider:undefined","timestamp":"2025-12-02T16:52:49.934Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:52:51.952Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:52:54.949Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:52:59.014Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:53:01.710Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:53:03.947Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:53:06.949Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:53:11.010Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:53:13.934Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:53:16.933Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:53:19.930Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:53:23.004Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:53:25.926Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:53:28.928Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:53:31.929Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:53:35.002Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:53:37.935Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:53:40.922Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:53:43.928Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:53:46.987Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:53:49.931Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:53:52.933Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:53:55.925Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:53:59.426Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:54:01.926Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:54:04.933Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:54:41.584Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:54:42.949Z"}
+{"level":"info","message":"Client disconnected: D3AH_QRuam3j3v57AAAD","timestamp":"2025-12-02T16:54:43.157Z"}
+{"level":"info","message":"New client connected: 2fJvPhcC7cGY-htxAAAJ","timestamp":"2025-12-02T16:54:45.262Z"}
+{"level":"info","message":"Socket 2fJvPhcC7cGY-htxAAAJ joined room driver:692f1905cdbccf3c26e97cf5","timestamp":"2025-12-02T16:54:45.273Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:55:02.000Z"}
+{"level":"info","message":"Ride requested: 692f19e7cdbccf3c26e97d6f","timestamp":"2025-12-02T16:55:03.831Z"}
+{"level":"info","message":"Found 1 nearby drivers","timestamp":"2025-12-02T16:55:03.841Z"}
+{"level":"info","message":"Sent request to driver 692f1905cdbccf3c26e97cf5","timestamp":"2025-12-02T16:55:03.842Z"}
+{"level":"info","message":"Driver 692f1905cdbccf3c26e97cf5 assigned to trip 692f19e7cdbccf3c26e97d6f","timestamp":"2025-12-02T16:55:03.849Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:55:04.925Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:55:14.114Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:55:16.896Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:55:19.904Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:55:22.896Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:55:26.003Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:55:28.930Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:55:31.927Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:55:34.930Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:55:38.046Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:55:40.939Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:55:43.926Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:55:46.928Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:55:50.006Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:55:52.897Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:55:55.898Z"}
+{"level":"info","message":"Client disconnected: 2fJvPhcC7cGY-htxAAAJ","timestamp":"2025-12-02T16:56:14.386Z"}
+{"level":"info","message":"New client connected: 8Ksb_MRj5TdTIAQKAAAL","timestamp":"2025-12-02T16:56:16.526Z"}
+{"level":"info","message":"Socket 8Ksb_MRj5TdTIAQKAAAL joined room driver:692f1905cdbccf3c26e97cf5","timestamp":"2025-12-02T16:56:16.535Z"}
+{"level":"info","message":"Client disconnected: 6qFCrP6k1JIDYx-HAAAH","timestamp":"2025-12-02T16:56:30.138Z"}
+{"level":"info","message":"New client connected: 4KD2S5CsIjP93jctAAAN","timestamp":"2025-12-02T16:56:32.212Z"}
+{"level":"info","message":"Socket 4KD2S5CsIjP93jctAAAN joined room rider:692ec17ef997f979824cec52","timestamp":"2025-12-02T16:56:32.220Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:57:28.823Z"}
+{"level":"info","message":"Ride requested: 692f1a7acdbccf3c26e97da8","timestamp":"2025-12-02T16:57:30.910Z"}
+{"level":"info","message":"No drivers found for trip 692f1a7acdbccf3c26e97da8","timestamp":"2025-12-02T16:57:30.913Z"}
+{"level":"info","message":"Found 0 nearby drivers","timestamp":"2025-12-02T16:57:30.914Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:57:31.918Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:57:34.761Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:57:37.763Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:57:40.801Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:57:43.933Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:57:50.614Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:57:53.673Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:57:56.926Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:57:59.924Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:58:02.925Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:58:05.978Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:58:08.612Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:58:11.612Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:58:14.610Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:58:19.405Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:58:22.354Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:58:25.348Z"}
+{"level":"info","message":"Client disconnected: 8Ksb_MRj5TdTIAQKAAAL","timestamp":"2025-12-02T16:58:26.443Z"}
+{"level":"info","message":"New client connected: 5Hkl46cd6TmUHgePAAAP","timestamp":"2025-12-02T16:58:28.590Z"}
+{"level":"info","message":"Socket 5Hkl46cd6TmUHgePAAAP joined room driver:692f1905cdbccf3c26e97cf5","timestamp":"2025-12-02T16:58:28.604Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:58:36.974Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:58:39.928Z"}
+{"level":"info","message":"Ride requested: 692f1ac0cdbccf3c26e97de8","timestamp":"2025-12-02T16:58:40.481Z"}
+{"level":"info","message":"No drivers found for trip 692f1ac0cdbccf3c26e97de8","timestamp":"2025-12-02T16:58:40.485Z"}
+{"level":"info","message":"Found 0 nearby drivers","timestamp":"2025-12-02T16:58:40.487Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:58:42.401Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:58:45.398Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:58:48.446Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:58:51.931Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:58:54.927Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:58:57.927Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:59:00.967Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:59:03.397Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:59:06.404Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:59:09.925Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:59:12.991Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:59:15.935Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:59:18.930Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:59:21.928Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:59:25.000Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:59:27.924Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:59:30.924Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:59:33.937Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:59:36.981Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:59:39.929Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:59:42.926Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:59:45.921Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:59:49.002Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:59:51.923Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:59:54.935Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T16:59:57.927Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T17:00:01.465Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T17:00:03.932Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T17:00:06.937Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T17:00:23.655Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T17:00:24.400Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T17:00:27.922Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T17:00:30.931Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T17:00:33.405Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T17:00:36.474Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T17:00:39.397Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T17:00:42.397Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T17:00:45.397Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T17:00:48.449Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T17:00:51.397Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T17:00:54.402Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T17:00:57.403Z"}
+{"level":"warn","message":"Redis cache failed:","timestamp":"2025-12-02T17:01:00.462Z"}
+{"level":"info","message":"Client disconnected: 5Hkl46cd6TmUHgePAAAP","timestamp":"2025-12-02T17:01:02.394Z"}
+{"level":"error","message":"E11000 duplicate key error collection: rapidride.drivers index: vehicleNumber_1 dup key: { vehicleNumber: \"KA 00 XX 0000\" }","timestamp":"2025-12-02T17:01:22.347Z"}
